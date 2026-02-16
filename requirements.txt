@@ -1,0 +1,19 @@
+# Core dependencies for Binance Futures Trading Bot
+
+# Binance API client - handles all communication with Binance
+python-binance==1.0.19
+
+# CLI framework - provides excellent user experience with type hints
+typer[all]==0.12.3
+
+# Environment variables - securely load API keys from .env file
+python-dotenv==1.0.0
+
+# HTTP requests - used as backup for direct API calls if needed
+requests==2.31.0
+
+# Colorful terminal output - makes CLI more user-friendly
+colorama==0.4.6
+
+# Rich formatting - beautiful tables and console output
+rich==13.7.0
